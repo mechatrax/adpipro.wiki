@@ -30,7 +30,7 @@ Raspberry Pi 5 は、64-bit カーネルのみをサポートしており、32-b
 しかしながら、Raspberry Pi OS 32-bit では adpi-dkms パッケージ中でクロスコンパイルすることが困難です。  
 よって、32-bit 環境での IIO サブシステムの利用は非対応としています。  
 
-32-bit 環境を使用する場合は、[SPIDEV パッケージ](https://github.com/mechatrax/adpipro/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8#1-spi-%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88)の利用をご検討ください。  
+32-bit 環境を使用する場合は、[SPI パッケージ](https://github.com/mechatrax/adpipro/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8#1-spi-%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88)の利用をご検討ください。  
 
 ### 64-bit 環境での注意点
 特筆すべき問題は確認されていません。  

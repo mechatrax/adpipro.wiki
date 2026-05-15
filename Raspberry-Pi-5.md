@@ -1,8 +1,7 @@
-このページでは、Raspberry Pi 5 上での ADPi Pro の動作状況や確認済みの内容についてまとめています。  
-
 ## 概要
-本製品については、社内で継続的に動作検証を行っており、これまでの状況から長期稼働においても大きな問題が発生する可能性は低いと考えています。  
-なお、Raspberry Pi 5 との組み合わせでは特定のソフトウェア環境での動作に制限があります。詳細は以下をご覧ください。  
+Raspberry Pi 5 上での ADPi Pro の動作状況をまとめています。  
+社内で継続的に動作検証を行っており、安定して動作することを確認しています。  
+なお、特定のソフトウェア環境での動作に制限があります。詳細は以下をご覧ください。  
 
 ## ハードウェア
 
@@ -12,17 +11,11 @@
 
 ### 動作確認済み環境
 
-**Raspberry Pi OS Lite**
-
-```
-Release date: May 13th 2025
-System: 32-bit / 64-bit
-Kernel version: 6.12
-Debian version: 12 (bookworm)
-```
-
-> [!WARNING]
-> 32-bit 環境を使用する場合、[IIO サブシステム](https://github.com/mechatrax/adpipro/wiki/iio-サブシステム)は利用できません。詳細は次項をご覧ください。  
+[Raspberry Pi OS Lite](https://www.raspberrypi.com/software/operating-systems/)
+> Release date: May 13th 2025  
+System: 32-bit / 64-bit  
+Kernel version: 6.12  
+Debian version: 12 (bookworm)  
 
 ### 32-bit 環境での注意点
 Raspberry Pi 5 は、64-bit カーネルのみをサポートしており、32-bit カーネルを使用できません。  
